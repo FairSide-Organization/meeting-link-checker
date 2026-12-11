@@ -86,6 +86,7 @@ const LEGITIMATE_PLATFORMS: Record<
 
   // Additional platforms
   "whereby.com": { name: "Whereby" },
+  "otherside.xyz": { name: "Otherside" },
 };
 
 // Keywords that suggest a URL is trying to be a meeting link

@@ -1,6 +1,6 @@
 {
   "name": "meeting-link-checker",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Verify meeting links to protect against phishing scams",
   "scripts": {
     "dev": "next dev",
